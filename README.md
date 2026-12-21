@@ -1,31 +1,50 @@
-# Hi, I'm Gilberto (Frank) Segura 👋
+# Hi, I'm Gilberto Segura 👋
 
-**Senior Cloud & DevOps Architect** · Microsoft Azure · Madrid, Spain  
-Founder of **Belamatrix**
+**Senior Cloud & DevOps Architect** · Microsoft Azure · Madrid, Spain
 
-I design and build secure, scalable Azure platforms — from **Landing Zones** and **AKS** to **Infrastructure as Code** and **CI/CD** — and, lately, the infrastructure behind **AI platforms** (Azure AI Foundry, private networking, MCP servers).
+> 12+ years in IT · 7+ years in cloud architecture and DevSecOps on Microsoft Azure
 
-### 🏗️ What I work on
+I help organizations build **secure, scalable and well-governed Azure platforms** that accelerate cloud adoption and reduce operational complexity — combining hands-on engineering with architectural expertise to deliver reliable, maintainable solutions aligned with business needs.
 
-- **Azure Landing Zones** — Cloud Adoption Framework, hub-spoke networking, Azure Policy, RBAC, subscription vending
-- **Kubernetes** — AKS, ingress, observability, GitOps
-- **Infrastructure as Code** — Bicep, Terraform, ARM, Azure Verified Modules
-- **DevSecOps** — Azure DevOps & GitHub Actions with workload identity federation (no secrets)
-- **AI platforms** — private AI landing zones, Azure AI Foundry, AI gateways
+- 🏗️ Specialized in **Azure Landing Zones**, **Cloud Factories**, hybrid architectures and cloud-native platforms
+- 🏭 My **Cloud Factory** approach relies on reusable, version-controlled **Terraform modules** that standardize and accelerate Landing Zone deployments at enterprise scale
+- 🤖 I design and deploy infrastructure for **AI applications and agentic workloads** with **Microsoft Foundry** and **MCP**, automated with Azure DevOps and hosted on Azure container platforms
+- 🔄 Experience across cloud infrastructure, CI/CD, container and data platforms, **SAP environments** and enterprise integration
+
+### 🎯 Core expertise
+
+| Area | Technologies |
+|---|---|
+| ☁️ **Azure Cloud Architecture** | Microsoft Azure, Cloud Adoption Framework, Well-Architected Framework |
+| 🏛️ **Landing Zones & Governance** | Hub-spoke networking, Azure Policy, RBAC, subscription vending |
+| 🧱 **Infrastructure as Code** | Terraform, Terraform Enterprise, HCP Terraform, Bicep |
+| 🚀 **CI/CD** | GitHub Actions, Azure DevOps — workload identity federation, no secrets |
+| 📦 **Container Platforms** | Docker, AKS, Azure Container Apps, Azure Web App for Containers |
+| 🛠️ **Platform Engineering** | Cloud modernization, reusable modules, self-service platforms |
+| 📊 **Data & Analytics** | Azure SQL, Microsoft Fabric, Azure Databricks |
+| 🤖 **AI & Agentic Workloads** | Microsoft Foundry, MCP servers, AI infrastructure |
+| 🔌 **API Management & Integration** | Azure API Management, enterprise integration |
 
 ### 🛠️ Stack
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![AKS](https://img.shields.io/badge/AKS-326CE5?logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
+![HCP Terraform](https://img.shields.io/badge/HCP_Terraform-844FBA?logo=hashicorp&logoColor=white)
 ![Bicep](https://img.shields.io/badge/Bicep-0078D4?logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azuredevops&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azuredevops&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-326CE5?logo=kubernetes&logoColor=white)
+![Container Apps](https://img.shields.io/badge/Container_Apps-0078D4?logo=microsoftazure&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure_SQL-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?logo=microsoft&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+![Microsoft Foundry](https://img.shields.io/badge/Microsoft_Foundry-5C2D91?logo=microsoft&logoColor=white)
+![API Management](https://img.shields.io/badge/API_Management-0078D4?logo=microsoftazure&logoColor=white)
 
 ### ✍🏻 Blog
 
-I write about Azure architecture in practice — AKS, networking, data and AI — at **[gilbertosegura.com](https://gilbertosegura.com/)** (in Spanish).
+I write about Azure architecture in practice — AKS, networking, data and AI — at **[gilbertosegura.com](https://gilbertosegura.com/)**.
 
 ### 📫 Contact
 
